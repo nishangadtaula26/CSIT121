@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Tier List Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Watch Tier List Feedback</h1>
+        <nav aria-label="Main navigation">
+            <a href="tierlist.html">Tier List</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact Us</h2>
+
+        <form>
+            <label for="name">Your name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="favorite">
+                1. Which watch brand is your favorite?
+            </label>
+            <select id="favorite" name="favorite">
+                <option value="rolex">Rolex</option>
+                <option value="omega">Omega</option>
+                <option value="casio">Casio</option>
+                <option value="seiko">Seiko</option>
+                <option value="other">Orient</option>
+            </select>
+
+            <fieldset>
+                <legend>
+                    2. Do you agree with my S-tier ranking?
+                </legend>
+                <label>
+                    <input type="radio" name="agree" value="yes">
+                    Yes
+                </label>
+                <label>
+                    <input type="radio" name="agree" value="no">
+                    No
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>
+                    3. What types of watches do you like?
+                </legend>
+                <label>
+                    <input type="checkbox" name="style" value="analog">
+                    Quartz Watches
+                </label>
+                <label>
+                    <input type="checkbox" name="style" value="analog">
+                    Automatic Watches
+                </label>
+                <label>
+                    <input type="checkbox" name="style" value="analog">
+                    Mechanical Watches
+                </label>
+                <label>
+                    <input type="checkbox" name="style" value="digital">
+                    Digital watches
+                </label>
+                <label>
+                    <input type="checkbox" name="style" value="smart">
+                    Smartwatches
+                </label>
+            </fieldset>
+
+            <label for="comments">Your comments:</label>
+            <textarea id="comments" name="comments" rows="5"
+                      placeholder="Let me know what you think.."></textarea>
+
+            <button type="button">Submit</button>
+        </form>
+    </main>
+</body>
+</html>

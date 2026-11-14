@@ -1,0 +1,93 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+header, main {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #20354a;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+thead {
+    background-color: #e5e5e5;
+}
+
+td img {
+    display: block;
+    margin: 10px auto 0;
+    max-width: 100%;
+    height: auto;
+}
+
+.tier-s { background-color: #f7b2b2; }
+.tier-a { background-color: #b9e4a9; }
+.tier-b { background-color: #fff2a6; }
+.tier-c { background-color: #ffd49b; }
+.tier-d { background-color: #e5b5ee; }
+
+form {
+    max-width: 600px;
+}
+
+form > label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input[type="text"], input[type="email"], select, textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #777;
+}
+
+fieldset {
+    margin-top: 15px;
+    border: 1px solid #777;
+}
+
+fieldset label {
+    display: block;
+    margin: 8px 0;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+a:focus, input:focus, select:focus,
+textarea:focus, button:focus {
+    outline: 2px solid #005fcc;
+}
