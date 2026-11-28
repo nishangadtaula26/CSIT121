@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-
+<!DOCTYPE html >
+<html lang="en">
 <head>
     <title>Reads the XML data using JavaScript</title>
 
@@ -43,6 +43,9 @@
             color: black;
             background: white;
         }
+.center {
+    text-align: center;
+}
     </style>
 
     <!--JavaScript-->
@@ -110,12 +113,11 @@
 </head>
 
 <body>
-    <center>
-        <button type="button" class="button" id="empButton" onclick="toggleData()">
-    Get Employees Data
-</button>
-    </center>
-
+ <div class="center">
+    <button type="button" class="button" id="empButton" onclick="toggleData()">
+        Get Employees Data
+    </button>
+</div>
     <br><br>
     <table id="id"></table>
 </body>
