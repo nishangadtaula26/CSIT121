@@ -47,6 +47,19 @@
 
     <!--JavaScript-->
     <script>
+        function toggleData() {
+    let table = document.getElementById("id");
+    let button = document.getElementById("empButton");
+
+    if (table.style.display == "none" || table.innerHTML == "") {
+        loadXMLDoc();
+        table.style.display = "table";
+        button.innerHTML = "Hide Employees Data";
+    } else {
+        table.style.display = "none";
+        button.innerHTML = "Get Employees Data";
+    }
+}
         function loadXMLDoc() {
             let xmlhttp = new XMLHttpRequest();
             xmlhttp.onreadystatechange = function () {
@@ -98,9 +111,9 @@
 
 <body>
     <center>
-        <button type="button" class="button" onclick="loadXMLDoc()">
-            Get Employees Details
-        </button>
+        <button type="button" class="button" id="empButton" onclick="toggleData()">
+    Get Employees Data
+</button>
     </center>
 
     <br><br>
