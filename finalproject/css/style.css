@@ -1,0 +1,222 @@
+/* Fresh Bakes Bakery css */
+/* colors: navy #2d4a6e and gold #ecc585 from the logo */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #333333;
+  background-color: #fffaf2;
+}
+
+h1, h2, h3 {
+  font-family: "Lilita One", Arial, sans-serif;
+  font-weight: normal;
+  color: #2d4a6e;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* header */
+header {
+  background-color: #2d4a6e;
+  text-align: center;
+  padding: 10px;
+}
+
+.logo {
+  width: 150px;
+}
+
+/* nav menu */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: block;
+  color: #ecc585;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #ecc585;
+  color: #2d4a6e;
+}
+
+nav a:focus {
+  background-color: #ecc585;
+  color: #2d4a6e;
+}
+
+.current {
+  text-decoration: underline;
+}
+
+/* banner at top of each page */
+.banner {
+  background-image: url("../images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-color: #2d4a6e;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.banner h1 {
+  color: #ecc585;
+  font-size: 40px;
+  margin-top: 0;
+}
+
+.homebanner {
+  background-image: url("../images/hero.jpg");
+  padding: 90px 20px;
+}
+
+.button {
+  background-color: #ecc585;
+  color: #2d4a6e;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 20px;
+}
+
+.button:hover {
+  background-color: white;
+}
+
+/* main content */
+.content {
+  width: 90%;
+  margin: auto;
+  padding-bottom: 20px;
+}
+
+.center {
+  text-align: center;
+}
+
+/* cards for the sweets */
+.card {
+  background-color: white;
+  border: 2px solid #ecc585;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: #f8ecd4;
+}
+
+.price {
+  font-weight: bold;
+  color: #2d4a6e;
+}
+
+/* table */
+.tablebox {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th {
+  background-color: #2d4a6e;
+  color: #ecc585;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #dddddd;
+}
+
+tr:nth-child(even) {
+  background-color: #f8ecd4;
+}
+
+/* side boxes */
+aside {
+  background-color: #f8ecd4;
+  border: 2px solid #ecc585;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.box {
+  background-color: white;
+  border-left: 5px solid #ecc585;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+}
+
+dt {
+  font-weight: bold;
+}
+
+/* footer */
+footer {
+  background-color: #2d4a6e;
+  color: #ecc585;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* bigger screens get columns */
+@media (min-width: 800px) {
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .card {
+    width: 30%;
+  }
+
+  .columns {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .left {
+    width: 62%;
+  }
+
+  .right {
+    width: 33%;
+  }
+
+  .banner h1 {
+    font-size: 50px;
+  }
+}
